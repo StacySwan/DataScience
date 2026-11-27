@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интересные факты о космосе</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0b1026, #1b2a49);
+            color: #ffffff;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: rgba(0, 0, 0, 0.25);
+        }
+
+            header h1 {
+                font-size: 42px;
+                margin-bottom: 10px;
+            }
+
+            header p {
+                font-size: 18px;
+                color: #cbd5ff;
+            }
+
+        main {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .facts {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .fact {
+            padding: 24px;
+            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.1);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s, background 0.3s;
+        }
+
+            .fact:hover {
+                transform: translateY(-8px);
+                background: rgba(255, 255, 255, 0.18);
+            }
+
+            .fact h2 {
+                color: #8ab4ff;
+            }
+
+        .highlight {
+            margin-top: 40px;
+            padding: 25px;
+            border-left: 5px solid #8ab4ff;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #b8c2e0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌌 Удивительный космос</h1>
+        <p>Несколько фактов, которые помогут взглянуть на Вселенную по-новому</p>
+    </header>
+
+    <main>
+        <section class="facts">
+            <article class="fact">
+                <h2>☀️ Солнце</h2>
+                <p>
+                    Солнце содержит около 99,8% всей массы Солнечной системы.
+                    Его свет достигает Земли примерно за 8 минут и 20 секунд.
+                </p>
+            </article>
+
+            <article class="fact">
+                <h2>🌍 Земля</h2>
+                <p>
+                    Земля — единственная известная планета, на которой существует
+                    жизнь. Более 70% её поверхности покрыто водой.
+                </p>
+            </article>
+
+            <article class="fact">
+                <h2>🔴 Марс</h2>
+                <p>
+                    На Марсе находится Олимп — самый высокий известный вулкан
+                    в Солнечной системе. Его высота примерно в три раза больше
+                    высоты Эвереста.
+                </p>
+            </article>
+
+            <article class="fact">
+                <h2>🪐 Сатурн!</h2>
